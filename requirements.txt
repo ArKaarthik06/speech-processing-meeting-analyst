@@ -1,0 +1,16 @@
+numpy>=1.26.0
+scipy>=1.13.0
+scikit-learn>=1.5.0
+av>=14.0.0
+soundfile>=0.12.1
+librosa>=0.10.2
+torch>=2.2.0
+transformers>=4.45.0
+faster-whisper>=1.1.0
+jiwer>=3.0.0
+streamlit>=1.38.0
+openrouter>=1.0.0
+groq>=0.11.0
+openai>=1.50.0
+python-dotenv>=1.0.0
+matplotlib>=3.8.0
