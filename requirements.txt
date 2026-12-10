@@ -1,16 +1,26 @@
-numpy>=1.26.0
-scipy>=1.13.0
-scikit-learn>=1.5.0
-av>=14.0.0
-soundfile>=0.12.1
-librosa>=0.10.2
-torch>=2.2.0
-transformers>=4.45.0
-faster-whisper>=1.1.0
-jiwer>=3.0.0
-streamlit>=1.38.0
-openrouter>=1.0.0
-groq>=0.11.0
-openai>=1.50.0
-python-dotenv>=1.0.0
-matplotlib>=3.8.0
+# Python 3.10-3.12 recommended (3.11 tested). Install:  pip install -r requirements.txt
+# --- audio / speech ---
+av>=14.0                 # decode any audio/video container (bundled FFmpeg)
+soundfile>=0.12
+librosa>=0.10            # MFCC baseline only
+faster-whisper==1.2.1    # Whisper ASR (CTranslate2) + Silero VAD
+torch==2.5.1
+torchaudio==2.5.1
+speechbrain==1.0.3       # ECAPA-TDNN speaker embeddings
+huggingface-hub<1.0      # speechbrain 1.0.3 still passes `use_auth_token`
+# --- ML / data ---
+numpy>=1.26,<2.1
+scipy>=1.11
+scikit-learn>=1.4
+pandas>=2.0
+# --- minutes / LLM ---
+httpx>=0.27              # Ollama (local LLM)
+openai>=1.40             # OpenRouter / Groq / OpenAI (OpenAI-compatible APIs)
+python-dotenv>=1.0
+dateparser>=1.2          # "by next Friday" -> calendar date
+# --- app ---
+streamlit>=1.40
+# --- evaluation / tests ---
+jiwer>=3.0               # WER
+rouge-score>=0.1.2       # ROUGE vs AMI human summaries
+pytest>=8.0
