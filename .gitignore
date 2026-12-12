@@ -1,9 +1,12 @@
 .env
+.venv/
 __pycache__/
 *.pyc
 .pytest_cache/
 data/
 outputs/
-lab experiment/
-voice samples/*.mp3
+*.part
 *.crdownload
+.DS_Store
+MinutesAI_demo/
+MinutesAI_demo.zip
